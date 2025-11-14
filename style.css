@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* ----------- MOBILE (mặc định) ----------- */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.box {
+  width: 100%;
+  background: #f2f2f2;
+  padding: 15px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ----------- TABLET ≥ 772px ----------- */
+@media (min-width: 772px) {
+  .box {
+    width: 45%;
+  }
+
+  .box img {
+    max-height: 30vh; /* ảnh không quá 30% chiều cao viewport */
+    object-fit: cover;
+  }
+}
+
+/* ----------- LARGE SCREEN ≥ 998px ----------- */
+@media (min-width: 998px) {
+  .box {
+    width: 30%;
+  }
+}
